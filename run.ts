@@ -42,7 +42,7 @@ const lines = raw.split(/\r?\n/)
 const { solve } = await import(solutionUrl.href)
 
 const start = performance.now()
-const result = solve(lines, useExample)
+const result = await solve(lines, useExample)
 const elapsed = performance.now() - start
 
 console.log(result)
